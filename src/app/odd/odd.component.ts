@@ -6,5 +6,5 @@ import { Component, Input } from '@angular/core';
   styleUrls: ['./odd.component.css']
 })
 export class OddComponent {
-  @Input() number: number;
+  @Input() number!: number;
 }
